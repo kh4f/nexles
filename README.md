@@ -17,9 +17,7 @@ bunx tskeep
 To apply the patch automatically after every dependency install, add it to your `prepare` script:
 
 ```json
-{
-  "scripts": {
-    "prepare": "bunx tskeep"
-  }
+"scripts": {
+  "prepare": "bunx tskeep"
 }
 ```
