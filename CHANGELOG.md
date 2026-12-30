@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.0
+
+### 🚨 BREAKING CHANGES
+- **Package rename**: the `tskeep` package was unpublished and replaced by `nexles`. [🡥](https://github.com/kh4f/nexles/commit/580fb01)
+
+**<sub>2026-12-30&ensp;•&ensp;[Diff](https://github.com/kh4f/nexles/compare/v0.1.1...v1.0.0)</sub>**
+
 ## v0.1.1
 
 ### 📋 Docs

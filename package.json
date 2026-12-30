@@ -1,6 +1,6 @@
 {
 	"name": "nexles",
-	"version": "0.1.1",
+	"version": "1.0.0",
 	"description": "🤐 Stop Next.js from Polluting Your tsconfig",
 	"author": "kh4f",
 	"license": "MIT",
